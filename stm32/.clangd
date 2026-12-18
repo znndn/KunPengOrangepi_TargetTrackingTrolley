@@ -1,0 +1,29 @@
+CompileFlags:
+  CompilationDatabase: ./build/Target 1
+  Add:
+    - --target=arm-none-eabi
+    - -std=c99
+    - -ferror-limit=0
+    - -D__CC_ARM
+    - -D__arm__
+    - -D__TARGET_CPU_CORTEX_M3
+    - -isystemC:/Users/zheng/AppData/Local/Keil_v5/ARM/ARMCC/include
+  Remove:
+    - --apcs=*
+    - --cpu
+    - Cortex-M3
+    - --li
+    - --c99
+    - --split_sections
+    - --diag_suppress=*
+    - --no_depend_system_headers
+    - --depend
+    - --strict
+    - --enum_is_int
+    - --gnu
+    - --signed_chars
+    - --split_ldm
+    - --execute_only
+    - -Otime
+Diagnostics:
+  UnusedIncludes: None
